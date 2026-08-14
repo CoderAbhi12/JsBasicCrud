@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../index.css">
+    <script src="../scripts/CreateUser.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+
+        <figure class="logo">CRUD App</figure>
+         <nav class="navlinks">
+            <a href="../index.html">Home</a>
+            <a href=".createUser.html">Create User</a>
+            <a href="./AllUsers.html">All Users</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+          <h1> Create user</h1>
+    </main>
+
+    <form id="register-form" class="form">
+       <label for="fullname">Fullname</label>
+       <input type="text" name="fullname" id="fullname" placeholder=" jhon doe" required>
+       <br>
+
+       <label for="email">Email</label>
+       <input type="email" name="email" id="email" placeholder=" jhon@gmail.com" required>
+       <br>
+
+       <label for="password">Password</label>
+       <input type="password" name="password" id="password" placeholder="********" minlength="6" required>
+       <br>
+       <button>Create</button>
+       
+    </form>
+
+      
+
+
+</body>
+</html>
