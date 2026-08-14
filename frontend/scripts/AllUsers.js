@@ -3,7 +3,7 @@ const usersContainer = document.querySelector("#users-container");
 
 async function getAllUsers(){
     try{
-            let resp = await fetch("http://localhost:5000/users");
+            let resp = await fetch("https://jsbasiccrud.onrender.com");
             let data = await resp.json();
             // console.log(data);
             displayUsers(data);
@@ -38,7 +38,7 @@ function displayUsers(users){
 
 async function deleteUser(id){
     // console.log("Delete this User" , id);
-    fetch(`http://localhost:5000/users/${id}`,{
+    fetch(`https://jsbasiccrud.onrender.com/${id}`,{
         method : "DELETE" , 
 
     });

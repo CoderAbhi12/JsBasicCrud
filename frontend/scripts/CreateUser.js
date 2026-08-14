@@ -21,7 +21,7 @@ registerForm.addEventListener("submit" , async(e) => {
 
 
     //!  SEND NEWuser to database
-    await fetch("http://localhost:5000/users",{
+    await fetch("https://jsbasiccrud.onrender.com",{
         method : "POST",
         body  : JSON.stringify(newUser),
         headers : {

@@ -31,7 +31,7 @@ editForm.addEventListener("submit" , async(e) => {
             password : passwordInpute.value,
         };
 
-        await fetch(`http://localhost:5000/users/${id}`, {
+        await fetch(`https://jsbasiccrud.onrender.com/${id}`, {
             method:"PUT",
             body : JSON.stringify(updatedData),
             headers: {
